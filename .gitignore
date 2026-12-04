@@ -2,7 +2,12 @@ accounts.txt
 *.txt
 !requirements.txt
 ultra0-report/
+multiline-ultra-report/
+.runtime/
 *.png
+*.db
+*.zip
+*.pyc
 __pycache__/
 .DS_Store
 waydroid_script/
